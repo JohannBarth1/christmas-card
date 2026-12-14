@@ -156,9 +156,9 @@
 
 <div class="stage" id="stage">
   <div class="lights" id="lights" aria-hidden="true"></div>
-  <div class="page active" data-i="0"><img src="assets/merry-christmas.jpg" alt="Frohe Weihnachten von Familie Barth, signed by Johann, Erika, Rosie, Paul and Nico"></div>
+  <div class="page active" data-i="0"><img id="imgGreeting" src="assets/merry-christmas-en.jpg" alt="Merry Christmas from Family Barth, signed by Johann, Erika, Rosie, Paul and Nico"></div>
   <div class="page" data-i="1"><img src="assets/family-photo.jpg" alt="The Barth family sitting together on a couch"></div>
-  <div class="page" data-i="2"><img src="assets/grateful-collage.jpg" alt="Photos of the children with the words Dankbar für 2026"></div>
+  <div class="page" data-i="2"><img id="imgCollage" src="assets/grateful-collage-en.jpg" alt="Photos of the children with the words Grateful for 2026"></div>
   <div class="page" data-i="3"><img src="assets/rosie-drawing.jpg" alt="Rosie's crayon drawing of a Christmas tree with holly and berries, signed Rosie"></div>
 </div>
 
@@ -182,6 +182,8 @@
   document.getElementById('prev').setAttribute('aria-label', i18n.prev);
   document.getElementById('next').setAttribute('aria-label', i18n.next);
   document.documentElement.lang = isGerman ? 'de' : 'en';
+  document.getElementById('imgGreeting').src = isGerman ? 'assets/merry-christmas-de.jpg' : 'assets/merry-christmas-en.jpg';
+  document.getElementById('imgCollage').src = isGerman ? 'assets/grateful-collage-de.jpg' : 'assets/grateful-collage-en.jpg';
 
   // Snow, with a sprinkle of festive glyphs mixed in
   var snow = document.getElementById('snow');
